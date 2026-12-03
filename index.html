@@ -1,4 +1,329 @@
+
 <!DOCTYPE html>
-<HTML>
-  Hello World!
-</HTML>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Semiconductor Device Modeling Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #172b42;
+            color: white;
+            padding: 45px 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            color: #c5d6e6;
+            margin-bottom: 0;
+        }
+
+        nav {
+            background-color: #243e59;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            color: #172b42;
+            border-bottom: 2px solid #d5dce3;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #243e59;
+        }
+
+        a {
+            color: #28659a;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(280px, 1fr)
+            );
+            gap: 20px;
+        }
+
+        .project-card {
+            background-color: white;
+            border: 1px solid #d5dce3;
+            border-radius: 6px;
+            padding: 20px;
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+        }
+
+        .project-card li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            background-color: #172b42;
+            color: #c5d6e6;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Semiconductor Device Modeling Portfolio</h1>
+
+        <p>
+            Device Physics | Compact Modeling |
+            Data Analysis | Python
+        </p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#methodology">Methodology</a>
+    </nav>
+
+    <main>
+
+        <!-- ABOUT -->
+
+        <section id="about">
+
+            <h2>About This Portfolio</h2>
+
+            <p>
+                This portfolio documents my ongoing work
+                in semiconductor device characterization,
+                compact model parameter extraction, and
+                computational analysis.
+            </p>
+
+            <p>
+                My background includes nearly ten years of
+                engineering experience at Medtronic, where
+                my responsibilities included semiconductor
+                device modeling, analog IC characterization,
+                statistical modeling, and simulation
+                automation.
+            </p>
+
+            <p>
+                The purpose of this portfolio is to refresh
+                and expand my technical expertise, explore
+                modern semiconductor modeling techniques,
+                and demonstrate the practical application
+                of device physics through measurement data
+                analysis, simulation, and Python-based tools.
+            </p>
+
+        </section>
+
+        <!-- PROJECTS -->
+
+        <section id="projects">
+
+            <h2>Technical Exercises and Projects</h2>
+
+            <div class="project-grid">
+
+                <!-- MOSFET CHARACTERIZATION -->
+
+                <div class="project-card">
+
+                    <h3>MOSFET Characterization</h3>
+
+                    <p>
+                        Analysis of MOSFET electrical
+                        characteristics and the underlying
+                        physical mechanisms.
+                    </p>
+
+                    <ul>
+                        <li>
+                            <a href="mosfet/id-vg.html">
+                                I<sub>D</sub>–V<sub>GS</sub>
+                                Characterization
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="mosfet/gm.html">
+                                Transconductance Analysis
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="mosfet/vt.html">
+                                Threshold Voltage Extraction
+                            </a>
+                        </li>
+
+                        <li>Subthreshold Swing</li>
+                        <li>DIBL</li>
+                        <li>Mobility Degradation</li>
+                        <li>Channel Length Modulation</li>
+                    </ul>
+
+                </div>
+
+                <!-- COMPACT MODELING -->
+
+                <div class="project-card">
+
+                    <h3>Compact Modeling</h3>
+
+                    <p>
+                        Parameter extraction, model fitting,
+                        and validation across device
+                        geometries and bias conditions.
+                    </p>
+
+                    <ul>
+                        <li>Long-Channel MOSFET Modeling</li>
+                        <li>Short-Channel Effects</li>
+                        <li>Geometry-Dependent Parameters</li>
+                        <li>BSIM Modeling</li>
+                        <li>Model Validation</li>
+                    </ul>
+
+                </div>
+
+                <!-- STATISTICAL MODELING -->
+
+                <div class="project-card">
+
+                    <h3>Statistical Device Modeling</h3>
+
+                    <p>
+                        Analysis of semiconductor process
+                        variation and device mismatch.
+                    </p>
+
+                    <ul>
+                        <li>Data Distributions</li>
+                        <li>Outlier Identification</li>
+                        <li>Q–Q Plots</li>
+                        <li>Device Mismatch</li>
+                        <li>Monte Carlo Simulation</li>
+                    </ul>
+
+                </div>
+
+                <!-- PYTHON -->
+
+                <div class="project-card">
+
+                    <h3>Python and Automation</h3>
+
+                    <p>
+                        Development of reusable computational
+                        tools for semiconductor device
+                        modeling.
+                    </p>
+
+                    <ul>
+                        <li>
+                            <a href="python/csv-import.html">
+                                Importing Measurement Data
+                            </a>
+                        </li>
+
+                        <li>Numerical Differentiation</li>
+                        <li>Data Visualization</li>
+                        <li>Automated Parameter Extraction</li>
+                        <li>Model Fitting and Optimization</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- METHODOLOGY -->
+
+        <section id="methodology">
+
+            <h2>Methodology</h2>
+
+            <p>
+                Each exercise is intended to connect the
+                underlying device physics with practical
+                modeling considerations. Where applicable,
+                projects include:
+            </p>
+
+            <ul>
+                <li>Technical objectives</li>
+                <li>Device physics and theoretical background</li>
+                <li>Measurement or synthetic datasets</li>
+                <li>Python source code</li>
+                <li>Plots and extracted parameters</li>
+                <li>Analysis and engineering conclusions</li>
+            </ul>
+
+            <p>
+                This portfolio is an ongoing project and
+                will expand to include increasingly complex
+                device structures and modeling techniques.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Semiconductor Device Modeling Portfolio
+        | Ongoing Work
+    </footer>
+
+</body>
+
+</html>
