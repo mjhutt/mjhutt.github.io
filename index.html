@@ -3,71 +3,98 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Semiconductor Device Modeling Portfolio</title>
+    <meta name="description"
+          content="Engineering portfolio featuring modeling,
+          simulation, data analysis, and automation projects.">
+
+    <title>Michael Hutt | Engineering Portfolio</title>
 
     <style>
+
+        /* GENERAL PAGE STYLING */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             font-family: Arial, Helvetica, sans-serif;
             background-color: #f4f6f8;
-            color: #333;
+            color: #333333;
             margin: 0;
             line-height: 1.7;
         }
 
+        /* HEADER */
+
         header {
             background-color: #172b42;
             color: white;
-            padding: 45px 25px;
+            padding: 45px 20px;
             text-align: center;
         }
 
         header h1 {
+            font-size: 36px;
             margin: 0;
-            font-size: 32px;
+        }
+
+        header h2 {
+            font-size: 26px;
+            font-weight: normal;
+            margin: 5px 0;
         }
 
         header p {
             color: #c5d6e6;
+            font-size: 16px;
             margin-bottom: 0;
         }
 
+        /* NAVIGATION BAR */
+
         nav {
             background-color: #243e59;
-            text-align: center;
             padding: 12px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
         }
 
         nav a {
             color: white;
             text-decoration: none;
-            margin: 0 12px;
         }
 
         nav a:hover {
             text-decoration: underline;
         }
 
+        /* MAIN CONTENT */
+
         main {
-            max-width: 1000px;
+            max-width: 1050px;
             margin: auto;
             padding: 25px;
         }
 
         section {
-            margin-bottom: 35px;
+            margin-bottom: 40px;
         }
 
-        h2 {
+        section h2 {
             color: #172b42;
             border-bottom: 2px solid #d5dce3;
             padding-bottom: 8px;
-        }
-
-        h3 {
-            color: #243e59;
         }
 
         a {
@@ -79,10 +106,12 @@
             text-decoration: underline;
         }
 
+        /* PROJECT CARDS */
+
         .project-grid {
             display: grid;
             grid-template-columns: repeat(
-                auto-fit, minmax(280px, 1fr)
+                auto-fit, minmax(min(100%, 280px), 1fr)
             );
             gap: 20px;
         }
@@ -91,195 +120,285 @@
             background-color: white;
             border: 1px solid #d5dce3;
             border-radius: 6px;
-            padding: 20px;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
         }
 
         .project-card h3 {
-            margin-top: 0;
+            color: #243e59;
+            margin-top: 8px;
+            margin-bottom: 5px;
         }
 
-        .project-card li {
-            margin-bottom: 8px;
+        .project-card p {
+            font-size: 15px;
         }
+
+        .project-card a {
+            margin-top: auto;
+            font-weight: bold;
+        }
+
+        .project-status {
+            color: #657789;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* TECHNICAL SKILLS */
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            background-color: #e4ebf2;
+            color: #243e59;
+            border-radius: 4px;
+            padding: 7px 13px;
+            font-size: 14px;
+        }
+
+        /* FOOTER */
 
         footer {
             background-color: #172b42;
             color: #c5d6e6;
             text-align: center;
-            padding: 20px;
+            padding: 25px;
             font-size: 14px;
         }
+
+        /* MOBILE DISPLAY */
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            header h2 {
+                font-size: 22px;
+            }
+
+            main {
+                padding: 15px;
+            }
+
+            nav {
+                gap: 15px;
+            }
+        }
+
     </style>
 
 </head>
 
 <body>
 
+    <!-- PAGE HEADER -->
+
     <header>
-        <h1>Semiconductor Device Modeling Portfolio</h1>
+
+        <h1>Michael Hutt</h1>
+
+        <h2>Engineering Portfolio</h2>
 
         <p>
-            Device Physics | Compact Modeling |
-            Data Analysis | Python
+            Modeling | Simulation | Data Analysis | Automation
         </p>
+
     </header>
 
+
+    <!-- NAVIGATION -->
+
     <nav>
+
         <a href="#about">About</a>
+
         <a href="#projects">Projects</a>
-        <a href="#methodology">Methodology</a>
+
+        <a href="#skills">Technical Skills</a>
+
     </nav>
+
 
     <main>
 
-        <!-- ABOUT -->
+        <!-- ABOUT SECTION -->
 
         <section id="about">
 
             <h2>About This Portfolio</h2>
 
             <p>
-                This portfolio documents my ongoing work
-                in semiconductor device characterization,
-                compact model parameter extraction, and
-                computational analysis.
+                This portfolio showcases my ongoing technical
+                projects in engineering analysis, computational
+                modeling, simulation, and automation.
             </p>
 
             <p>
                 My background includes nearly ten years of
-                engineering experience at Medtronic, where
-                my responsibilities included semiconductor
+                electrical engineering experience at Medtronic,
+                where my responsibilities included semiconductor
                 device modeling, analog IC characterization,
-                statistical modeling, and simulation
-                automation.
+                statistical analysis, simulation automation,
+                and the development of engineering tools.
             </p>
 
             <p>
-                The purpose of this portfolio is to refresh
-                and expand my technical expertise, explore
-                modern semiconductor modeling techniques,
-                and demonstrate the practical application
-                of device physics through measurement data
-                analysis, simulation, and Python-based tools.
+                The purpose of this portfolio is to build upon
+                my previous engineering experience, expand my
+                technical capabilities, and demonstrate the
+                practical application of engineering principles,
+                numerical methods, and programming to solve
+                technical problems.
+            </p>
+
+            <p>
+                My current projects focus primarily on
+                semiconductor device characterization and
+                modeling, with an emphasis on developing
+                methods and tools that are applicable across
+                a variety of engineering disciplines.
             </p>
 
         </section>
 
-        <!-- PROJECTS -->
+
+        <!-- TECHNICAL PROJECTS -->
 
         <section id="projects">
 
-            <h2>Technical Exercises and Projects</h2>
+            <h2>Technical Projects</h2>
 
             <div class="project-grid">
 
-                <!-- MOSFET CHARACTERIZATION -->
+
+                <!-- DEVICE MODELING -->
 
                 <div class="project-card">
 
-                    <h3>MOSFET Characterization</h3>
+                    <span class="project-status">
+                        Current Focus
+                    </span>
+
+                    <h3>Semiconductor Device Modeling</h3>
 
                     <p>
-                        Analysis of MOSFET electrical
-                        characteristics and the underlying
-                        physical mechanisms.
+                        Semiconductor device physics,
+                        electrical characterization,
+                        compact modeling, and parameter
+                        extraction.
                     </p>
 
-                    <ul>
-                        <li>
-                            <a href="mosfet/id-vg.html">
-                                I<sub>D</sub>–V<sub>GS</sub>
-                                Characterization
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="mosfet/gm.html">
-                                Transconductance Analysis
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="mosfet/vt.html">
-                                Threshold Voltage Extraction
-                            </a>
-                        </li>
-
-                        <li>Subthreshold Swing</li>
-                        <li>DIBL</li>
-                        <li>Mobility Degradation</li>
-                        <li>Channel Length Modulation</li>
-                    </ul>
+                    <a href="device-modeling/index.html">
+                        View Projects &rarr;
+                    </a>
 
                 </div>
 
-                <!-- COMPACT MODELING -->
+
+                <!-- CIRCUIT DESIGN -->
 
                 <div class="project-card">
 
-                    <h3>Compact Modeling</h3>
+                    <span class="project-status">
+                        Planned
+                    </span>
+
+                    <h3>Circuit Design and Simulation</h3>
 
                     <p>
-                        Parameter extraction, model fitting,
-                        and validation across device
-                        geometries and bias conditions.
+                        Analog circuit analysis, SPICE
+                        simulation, circuit characterization,
+                        and performance evaluation.
                     </p>
-
-                    <ul>
-                        <li>Long-Channel MOSFET Modeling</li>
-                        <li>Short-Channel Effects</li>
-                        <li>Geometry-Dependent Parameters</li>
-                        <li>BSIM Modeling</li>
-                        <li>Model Validation</li>
-                    </ul>
 
                 </div>
 
-                <!-- STATISTICAL MODELING -->
+
+                <!-- STATISTICAL ANALYSIS -->
 
                 <div class="project-card">
 
-                    <h3>Statistical Device Modeling</h3>
+                    <span class="project-status">
+                        Planned
+                    </span>
+
+                    <h3>Statistical Analysis</h3>
 
                     <p>
-                        Analysis of semiconductor process
-                        variation and device mismatch.
+                        Data distributions, process variation,
+                        device mismatch, outlier identification,
+                        and Monte Carlo methods.
                     </p>
-
-                    <ul>
-                        <li>Data Distributions</li>
-                        <li>Outlier Identification</li>
-                        <li>Q–Q Plots</li>
-                        <li>Device Mismatch</li>
-                        <li>Monte Carlo Simulation</li>
-                    </ul>
 
                 </div>
 
-                <!-- PYTHON -->
+
+                <!-- PROGRAMMING -->
 
                 <div class="project-card">
 
-                    <h3>Python and Automation</h3>
+                    <span class="project-status">
+                        Current Focus
+                    </span>
+
+                    <h3>Programming and Automation</h3>
 
                     <p>
-                        Development of reusable computational
-                        tools for semiconductor device
-                        modeling.
+                        Python programming, data processing,
+                        automated analysis, visualization,
+                        and reusable engineering tools.
                     </p>
 
-                    <ul>
-                        <li>
-                            <a href="python/csv-import.html">
-                                Importing Measurement Data
-                            </a>
-                        </li>
+                    <a href="programming/index.html">
+                        View Projects &rarr;
+                    </a>
 
-                        <li>Numerical Differentiation</li>
-                        <li>Data Visualization</li>
-                        <li>Automated Parameter Extraction</li>
-                        <li>Model Fitting and Optimization</li>
-                    </ul>
+                </div>
+
+
+                <!-- NUMERICAL METHODS -->
+
+                <div class="project-card">
+
+                    <span class="project-status">
+                        Planned
+                    </span>
+
+                    <h3>Numerical Methods</h3>
+
+                    <p>
+                        Numerical differentiation, curve fitting,
+                        parameter estimation, optimization,
+                        and computational techniques.
+                    </p>
+
+                </div>
+
+
+                <!-- CHARACTERIZATION -->
+
+                <div class="project-card">
+
+                    <span class="project-status">
+                        Planned
+                    </span>
+
+                    <h3>Engineering Characterization</h3>
+
+                    <p>
+                        Measurement data analysis, performance
+                        evaluation, experimental methods,
+                        and model validation.
+                    </p>
 
                 </div>
 
@@ -287,41 +406,57 @@
 
         </section>
 
-        <!-- METHODOLOGY -->
 
-        <section id="methodology">
+        <!-- TECHNICAL SKILLS -->
 
-            <h2>Methodology</h2>
+        <section id="skills">
 
-            <p>
-                Each exercise is intended to connect the
-                underlying device physics with practical
-                modeling considerations. Where applicable,
-                projects include:
-            </p>
-
-            <ul>
-                <li>Technical objectives</li>
-                <li>Device physics and theoretical background</li>
-                <li>Measurement or synthetic datasets</li>
-                <li>Python source code</li>
-                <li>Plots and extracted parameters</li>
-                <li>Analysis and engineering conclusions</li>
-            </ul>
+            <h2>Technical Skills</h2>
 
             <p>
-                This portfolio is an ongoing project and
-                will expand to include increasingly complex
-                device structures and modeling techniques.
+                Technical skills and engineering methods
+                explored throughout this portfolio include:
             </p>
+
+            <div class="skills-container">
+
+                <span class="skill">Python</span>
+
+                <span class="skill">SPICE Simulation</span>
+
+                <span class="skill">Data Analysis</span>
+
+                <span class="skill">Device Physics</span>
+
+                <span class="skill">Parameter Extraction</span>
+
+                <span class="skill">Statistical Modeling</span>
+
+                <span class="skill">Numerical Methods</span>
+
+                <span class="skill">Data Visualization</span>
+
+                <span class="skill">Curve Fitting</span>
+
+                <span class="skill">Automation</span>
+
+                <span class="skill">Model Validation</span>
+
+                <span class="skill">Technical Documentation</span>
+
+            </div>
 
         </section>
 
     </main>
 
+
+    <!-- FOOTER -->
+
     <footer>
-        Semiconductor Device Modeling Portfolio
-        | Ongoing Work
+
+        Michael Hutt | Engineering Portfolio
+
     </footer>
 
 </body>
