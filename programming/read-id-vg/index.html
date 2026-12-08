@@ -24,54 +24,110 @@
     </nav>
 
     <main>
+
         <h2 class="project-title">
             Importing MOSFET I-V Characterization Data
         </h2>
 
         <section>
             <h3>Objective</h3>
-            <p>
 
+            <p>
+                The purpose of this project is to develop a Python script
+                to import I<sub>D</sub> versus V<sub>GS</sub> data from
+                a CSV file. The script converts the data from strings
+                to floating-point values and stores I<sub>D</sub> and
+                V<sub>GS</sub> in two separate lists. This functionality
+                will serve as a foundation for future projects involving
+                data analysis and device parameter extraction.
             </p>
         </section>
 
         <section>
             <h3>Input Data</h3>
-            <p>
 
+            <p>
+                The input data consists of AI-generated synthetic NMOS
+                I<sub>D</sub> versus V<sub>GS</sub> characterization data.
+                V<sub>GS</sub> is swept from 0 V to 1 V while
+                V<sub>DS</sub> is held constant at 50 mV. The data is
+                stored in a two-column CSV file, with V<sub>GS</sub>
+                recorded in volts and I<sub>D</sub> in amperes.
             </p>
         </section>
 
         <section>
             <h3>Implementation</h3>
-            <p>
 
+            <p>
+                The script uses the <code>csv</code> module from the
+                Python standard library to read the input file.
+                Two empty lists are initialized to store V<sub>GS</sub>
+                and I<sub>D</sub>. After opening the file, the script
+                skips the header row and iterates through the remaining
+                rows using a <code>for</code> loop. Within the loop,
+                the data is converted to floating-point values and
+                appended to the V<sub>GS</sub> and I<sub>D</sub> lists.
             </p>
         </section>
 
         <section>
             <h3>Results and Verification</h3>
-            <p>
 
+            <p>
+                The script successfully imported the data into two
+                separate lists. The number of elements in each list
+                was verified using the <code>len()</code> function.
+                Both the V<sub>GS</sub> and I<sub>D</sub> lists contained
+                11 elements, consistent with the number of data points
+                in the CSV file. This confirms that the expected number
+                of data points was imported but does not verify the
+                accuracy of the individual values.
             </p>
+
+            <figure>
+                <pre><code>print(len(vgs), len(id))</code></pre>
+                <figcaption>
+                    Listing 1. Verification of list lengths.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <pre><code>11 11</code></pre>
+                <figcaption>
+                    Output 1. Number of elements in the
+                    V<sub>GS</sub> and I<sub>D</sub> lists.
+                </figcaption>
+            </figure>
+
         </section>
 
         <section>
             <h3>Source Code and Data</h3>
+
             <ul>
                 <li>
-                    <a href="read_idvg.py">Python Source Code</a>
+                    <a href="https://github.com/mjhutt/mjhutt.github.io/blob/main/programming/read-id-vg/read_idvg.py">
+                        Python Source Code
+                    </a>
                 </li>
+
                 <li>
-                    <a href="nmos_idvg_vds_50mV.csv">CSV Dataset</a>
+                    <a href="https://github.com/mjhutt/mjhutt.github.io/blob/main/programming/read-id-vg/nmos_idvg_vds_50mV.csv">
+                        CSV Dataset
+                    </a>
                 </li>
             </ul>
         </section>
 
         <section>
             <h3>Future Development</h3>
-            <p>
 
+            <p>
+                This code will be reused and expanded upon in future
+                projects. Future revisions will incorporate error
+                checking to identify missing or invalid data before
+                performing numerical analysis.
             </p>
         </section>
 
@@ -84,4 +140,3 @@
 </body>
 
 </html>
-
